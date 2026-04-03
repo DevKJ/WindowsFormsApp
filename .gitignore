@@ -1,0 +1,25 @@
+# Visual Studio / VS Code
+.vs/
+.claude/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.dll
+*.exe
+*.pdb
+
+# NuGet
+packages/
+*.nupkg
+**/packages/*
+
+# User-specific
+*.rsuser
+*.suo
+*.cache
