@@ -82,10 +82,10 @@ namespace WindowsFormsApp
             this.dataGridView_DbData.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.dataGridView_DbData.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView_DbData.Location = new System.Drawing.Point(28, 300);
+            this.dataGridView_DbData.Location = new System.Drawing.Point(28, 335);
             this.dataGridView_DbData.Name = "dataGridView_DbData";
             this.dataGridView_DbData.RowTemplate.Height = 23;
-            this.dataGridView_DbData.Size = new System.Drawing.Size(620, 307);
+            this.dataGridView_DbData.Size = new System.Drawing.Size(700, 330);
             this.dataGridView_DbData.TabIndex = 6;
             // 
             // topDashboardLayout
@@ -93,9 +93,9 @@ namespace WindowsFormsApp
             this.topDashboardLayout.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.topDashboardLayout.ColumnCount = 5;
-            this.topDashboardLayout.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 16F));
-            this.topDashboardLayout.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 24F));
-            this.topDashboardLayout.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 24F));
+            this.topDashboardLayout.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 18F));
+            this.topDashboardLayout.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 23F));
+            this.topDashboardLayout.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 23F));
             this.topDashboardLayout.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 18F));
             this.topDashboardLayout.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 18F));
             this.topDashboardLayout.Controls.Add(this.diskPanel, 0, 0);
@@ -107,7 +107,7 @@ namespace WindowsFormsApp
             this.topDashboardLayout.Name = "topDashboardLayout";
             this.topDashboardLayout.RowCount = 1;
             this.topDashboardLayout.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.topDashboardLayout.Size = new System.Drawing.Size(1344, 220);
+            this.topDashboardLayout.Size = new System.Drawing.Size(1444, 250);
             this.topDashboardLayout.TabIndex = 1;
             // 
             // diskPanel
@@ -116,9 +116,9 @@ namespace WindowsFormsApp
             this.diskPanel.Controls.Add(this.diskUsageCard);
             this.diskPanel.Dock = System.Windows.Forms.DockStyle.Fill;
             this.diskPanel.Location = new System.Drawing.Point(3, 3);
-            this.diskPanel.MinimumSize = new System.Drawing.Size(205, 220);
+            this.diskPanel.MinimumSize = new System.Drawing.Size(240, 250);
             this.diskPanel.Name = "diskPanel";
-            this.diskPanel.Size = new System.Drawing.Size(209, 220);
+            this.diskPanel.Size = new System.Drawing.Size(253, 250);
             this.diskPanel.TabIndex = 0;
             // 
             // diskUsageCard
@@ -128,9 +128,9 @@ namespace WindowsFormsApp
             this.diskUsageCard.DriveLabel = "C:";
             this.diskUsageCard.FreeText = "여유 0 GB / 총 0 GB";
             this.diskUsageCard.Location = new System.Drawing.Point(0, 0);
-            this.diskUsageCard.MinimumSize = new System.Drawing.Size(205, 220);
+            this.diskUsageCard.MinimumSize = new System.Drawing.Size(240, 250);
             this.diskUsageCard.Name = "diskUsageCard";
-            this.diskUsageCard.Size = new System.Drawing.Size(209, 220);
+            this.diskUsageCard.Size = new System.Drawing.Size(253, 250);
             this.diskUsageCard.StatusText = "정상";
             this.diskUsageCard.TabIndex = 0;
             this.diskUsageCard.Text = "diskUsageCard";
@@ -144,9 +144,9 @@ namespace WindowsFormsApp
             this.cpuPanel.Controls.Add(this.lblCpuValue);
             this.cpuPanel.Controls.Add(this.lblCpuTitle);
             this.cpuPanel.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.cpuPanel.Location = new System.Drawing.Point(231, 3);
+            this.cpuPanel.Location = new System.Drawing.Point(275, 3);
             this.cpuPanel.Name = "cpuPanel";
-            this.cpuPanel.Size = new System.Drawing.Size(316, 214);
+            this.cpuPanel.Size = new System.Drawing.Size(326, 244);
             this.cpuPanel.TabIndex = 1;
             // 
             // cpuChart
@@ -154,9 +154,9 @@ namespace WindowsFormsApp
             this.cpuChart.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.cpuChart.Location = new System.Drawing.Point(10, 40);
+            this.cpuChart.Location = new System.Drawing.Point(10, 48);
             this.cpuChart.Name = "cpuChart";
-            this.cpuChart.Size = new System.Drawing.Size(296, 164);
+            this.cpuChart.Size = new System.Drawing.Size(306, 186);
             this.cpuChart.TabIndex = 1;
             // 
             // lblCpuValue
@@ -165,7 +165,7 @@ namespace WindowsFormsApp
             this.lblCpuValue.AutoSize = true;
             this.lblCpuValue.Font = new System.Drawing.Font("맑은 고딕", 9F);
             this.lblCpuValue.ForeColor = System.Drawing.Color.Gray;
-            this.lblCpuValue.Location = new System.Drawing.Point(268, 17);
+            this.lblCpuValue.Location = new System.Drawing.Point(278, 17);
             this.lblCpuValue.Name = "lblCpuValue";
             this.lblCpuValue.Size = new System.Drawing.Size(38, 15);
             this.lblCpuValue.TabIndex = 2;
@@ -190,9 +190,9 @@ namespace WindowsFormsApp
             this.memoryPanel.Controls.Add(this.lblMemoryValue);
             this.memoryPanel.Controls.Add(this.lblMemoryTitle);
             this.memoryPanel.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.memoryPanel.Location = new System.Drawing.Point(566, 3);
+            this.memoryPanel.Location = new System.Drawing.Point(645, 3);
             this.memoryPanel.Name = "memoryPanel";
-            this.memoryPanel.Size = new System.Drawing.Size(316, 214);
+            this.memoryPanel.Size = new System.Drawing.Size(326, 244);
             this.memoryPanel.TabIndex = 2;
             // 
             // memoryChart
@@ -200,9 +200,9 @@ namespace WindowsFormsApp
             this.memoryChart.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.memoryChart.Location = new System.Drawing.Point(10, 40);
+            this.memoryChart.Location = new System.Drawing.Point(10, 48);
             this.memoryChart.Name = "memoryChart";
-            this.memoryChart.Size = new System.Drawing.Size(296, 164);
+            this.memoryChart.Size = new System.Drawing.Size(306, 186);
             this.memoryChart.TabIndex = 2;
             // 
             // lblMemoryValue
@@ -211,7 +211,7 @@ namespace WindowsFormsApp
             this.lblMemoryValue.AutoSize = true;
             this.lblMemoryValue.Font = new System.Drawing.Font("맑은 고딕", 9F);
             this.lblMemoryValue.ForeColor = System.Drawing.Color.Gray;
-            this.lblMemoryValue.Location = new System.Drawing.Point(260, 17);
+            this.lblMemoryValue.Location = new System.Drawing.Point(270, 17);
             this.lblMemoryValue.Name = "lblMemoryValue";
             this.lblMemoryValue.Size = new System.Drawing.Size(46, 15);
             this.lblMemoryValue.TabIndex = 1;
@@ -236,9 +236,9 @@ namespace WindowsFormsApp
             this.downloadPanel.Controls.Add(this.lblDownloadValue);
             this.downloadPanel.Controls.Add(this.lblDownloadTitle);
             this.downloadPanel.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.downloadPanel.Location = new System.Drawing.Point(901, 3);
+            this.downloadPanel.Location = new System.Drawing.Point(1015, 3);
             this.downloadPanel.Name = "downloadPanel";
-            this.downloadPanel.Size = new System.Drawing.Size(235, 214);
+            this.downloadPanel.Size = new System.Drawing.Size(254, 244);
             this.downloadPanel.TabIndex = 3;
             // 
             // downloadChart
@@ -246,9 +246,9 @@ namespace WindowsFormsApp
             this.downloadChart.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.downloadChart.Location = new System.Drawing.Point(10, 40);
+            this.downloadChart.Location = new System.Drawing.Point(10, 48);
             this.downloadChart.Name = "downloadChart";
-            this.downloadChart.Size = new System.Drawing.Size(215, 164);
+            this.downloadChart.Size = new System.Drawing.Size(234, 186);
             this.downloadChart.TabIndex = 2;
             // 
             // lblDownloadValue
@@ -257,7 +257,7 @@ namespace WindowsFormsApp
             this.lblDownloadValue.AutoSize = true;
             this.lblDownloadValue.Font = new System.Drawing.Font("맑은 고딕", 9F);
             this.lblDownloadValue.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(180)))), ((int)(((byte)(255)))));
-            this.lblDownloadValue.Location = new System.Drawing.Point(171, 17);
+            this.lblDownloadValue.Location = new System.Drawing.Point(190, 17);
             this.lblDownloadValue.Name = "lblDownloadValue";
             this.lblDownloadValue.Size = new System.Drawing.Size(54, 15);
             this.lblDownloadValue.TabIndex = 1;
@@ -282,9 +282,9 @@ namespace WindowsFormsApp
             this.uploadPanel.Controls.Add(this.lblUploadValue);
             this.uploadPanel.Controls.Add(this.lblUploadTitle);
             this.uploadPanel.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.uploadPanel.Location = new System.Drawing.Point(1155, 3);
+            this.uploadPanel.Location = new System.Drawing.Point(1275, 3);
             this.uploadPanel.Name = "uploadPanel";
-            this.uploadPanel.Size = new System.Drawing.Size(186, 214);
+            this.uploadPanel.Size = new System.Drawing.Size(166, 244);
             this.uploadPanel.TabIndex = 4;
             // 
             // uploadChart
@@ -292,9 +292,9 @@ namespace WindowsFormsApp
             this.uploadChart.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.uploadChart.Location = new System.Drawing.Point(10, 40);
+            this.uploadChart.Location = new System.Drawing.Point(10, 48);
             this.uploadChart.Name = "uploadChart";
-            this.uploadChart.Size = new System.Drawing.Size(166, 164);
+            this.uploadChart.Size = new System.Drawing.Size(146, 186);
             this.uploadChart.TabIndex = 2;
             // 
             // lblUploadValue
@@ -303,7 +303,7 @@ namespace WindowsFormsApp
             this.lblUploadValue.AutoSize = true;
             this.lblUploadValue.Font = new System.Drawing.Font("맑은 고딕", 9F);
             this.lblUploadValue.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
-            this.lblUploadValue.Location = new System.Drawing.Point(122, 17);
+            this.lblUploadValue.Location = new System.Drawing.Point(102, 17);
             this.lblUploadValue.Name = "lblUploadValue";
             this.lblUploadValue.Size = new System.Drawing.Size(54, 15);
             this.lblUploadValue.TabIndex = 1;
@@ -340,9 +340,9 @@ namespace WindowsFormsApp
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 12F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1400, 781);
+            this.ClientSize = new System.Drawing.Size(1500, 860);
             this.Controls.Add(this.mainPanel);
-            this.MinimumSize = new System.Drawing.Size(1260, 720);
+            this.MinimumSize = new System.Drawing.Size(1380, 800);
             this.Name = "Form1";
             this.Text = "시스템 모니터";
             this.Load += new System.EventHandler(this.Form1_Load);

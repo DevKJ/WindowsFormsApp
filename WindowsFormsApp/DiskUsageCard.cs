@@ -7,8 +7,8 @@ namespace WindowsFormsApp
 {
     public class DiskUsageCard : Control
     {
-        private const float BaseWidth = 215F;
-        private const float BaseHeight = 220F;
+        private const float BaseWidth = 253F;
+        private const float BaseHeight = 250F;
 
         private float usagePercent;
         private string driveLabel = "C:";
@@ -32,8 +32,8 @@ namespace WindowsFormsApp
             Font = new Font("Segoe UI", 9F);
             ForeColor = Color.FromArgb(49, 64, 91);
             BackColor = Color.FromArgb(240, 240, 240);
-            MinimumSize = new Size(205, 220);
-            Size = new Size(215, 220);
+            MinimumSize = new Size(240, 250);
+            Size = new Size(253, 250);
         }
 
         public float UsagePercent

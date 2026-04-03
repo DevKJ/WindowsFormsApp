@@ -193,9 +193,9 @@ namespace WindowsFormsApp
             topDashboardLayout.SuspendLayout();
 
             topDashboardLayout.ColumnStyles.Clear();
-            topDashboardLayout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 16F));
-            topDashboardLayout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 24F));
-            topDashboardLayout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 24F));
+            topDashboardLayout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 18F));
+            topDashboardLayout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 23F));
+            topDashboardLayout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 23F));
             topDashboardLayout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 18F));
             topDashboardLayout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 18F));
 
@@ -205,8 +205,8 @@ namespace WindowsFormsApp
             ConfigureMetricPanel(downloadPanel, new Padding(0, 0, 16, 0));
             ConfigureMetricPanel(uploadPanel, new Padding(0));
 
-            diskPanel.MinimumSize = new Size(205, 220);
-            diskUsageCard.MinimumSize = new Size(205, 220);
+            diskPanel.MinimumSize = new Size(240, 250);
+            diskUsageCard.MinimumSize = new Size(240, 250);
 
             topDashboardLayout.ResumeLayout(false);
         }
